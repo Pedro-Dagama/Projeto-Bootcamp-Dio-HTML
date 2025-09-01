@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Veterinária PetCare</title>
+    <link rel="stylesheet" href="base.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      
+      <nav class="menu" aria-label="Menu principal">
+        <p class="menu-label">Acesse:</p>
+        <ul>
+          <li><a href="#" >Home</a></li>
+          <li><a href="#" >Sobre Nós</a></li>
+          <li><a href="#" >Serviços</a></li>
+          <li><a href="#" >Contato</a></li>
+        </ul>
+      </nav>
+
+      <main class="main">
+        
+        <header class="header">
+          <img
+            src="assets/image/image.png"
+            alt="Logo da Clínica Veterinária PetCare"
+            width="90"
+          />
+          <h1>Clínica Veterinária PetCare</h1>
+        </header>
+
+        
+        <section class="content">
+          <h2>Bem-vindo à PetCare</h2>
+          <p>
+            Na Clínica Veterinária <strong>PetCare</strong>, oferecemos
+            atendimento humanizado e especializado para cuidar do seu melhor
+            amigo. Trabalhamos com consultas, vacinação, exames laboratoriais,
+            emergências, além de banho & tosa com todo o carinho que seu pet
+            merece.
+          </p>
+
+          <figure align="center">
+            <img
+              src="assets/image/clinica-veterinaria-principal.png"
+              alt="Fachada da clínica veterinária PetCare"
+              width="500"
+            />
+            <figcaption>Fachada da nossa clínica.</figcaption>
+          </figure>
+
+          <h2>Conheça nosso espaço</h2>
+          <div align="center" class="video" aria-label="Vídeo institucional da clínica">
+            <iframe
+              width="500"
+              height="300"
+              src="https://www.youtube.com/embed/OurTI0PrSR8?si=u8-1CldEB20x-NRQ"
+              title="Vídeo institucional da Clínica Veterinária PetCare no YouTube"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          
+          <section aria-labelledby="servicos">
+            <h2 id="servicos">Serviços e Valores</h2>
+            <table aria-describedby="info-servicos">
+              <caption id="info-servicos">
+                Tabela com valores de consultas, vacinas e banho & tosa de
+                acordo com o dia da semana.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Serviço</th>
+                  <th scope="col">Seg-Sex</th>
+                  <th scope="col">Sábado</th>
+                  <th scope="col">Domingo/Feriado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Consulta</th>
+                  <td>R$ 120,00</td>
+                  <td>R$ 150,00</td>
+                  <td>R$ 180,00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Vacinação</th>
+                  <td>R$ 90,00</td>
+                  <td>R$ 100,00</td>
+                  <td>R$ 110,00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Banho & Tosa</th>
+                  <td>R$ 70,00</td>
+                  <td>R$ 85,00</td>
+                  <td>R$ 95,00</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+        
+          <section aria-labelledby="horarios">
+            <h2 id="horarios">Horários de Atendimento</h2>
+            <table aria-describedby="info-horarios">
+              <caption id="info-horarios">
+                Horários de funcionamento da clínica durante a semana, finais de
+                semana e feriados.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Dia</th>
+                  <th scope="col">Horário</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Segunda a Sexta</th>
+                  <td>08:00 - 18:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sábado</th>
+                  <td>08:00 - 14:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Domingo / Feriado</th>
+                  <td>Plantão Emergencial</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          
+          <section aria-labelledby="contato">
+            <h2 id="contato">Entre em Contato</h2>
+            <form action="#" method="post">
+              <div>
+                <label for="nome">Nome:</label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  required
+                  placeholder="Seu nome completo"
+                />
+              </div>
+
+              <div>
+                <label for="email">E-mail:</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="seuemail@exemplo.com"
+                />
+              </div>
+
+              <div>
+                <label for="assunto">Assunto:</label>
+                <input
+                  type="text"
+                  id="assunto"
+                  name="assunto"
+                  required
+                  placeholder="Assunto da mensagem"
+                />
+              </div>
+
+              <div>
+                <label for="mensagem">Mensagem:</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="5"
+                  required
+                  placeholder="Escreva sua mensagem aqui"
+                ></textarea>
+              </div>
+
+              <div>
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+              </div>
+            </form>
+          </section>
+
+          
+          <section aria-labelledby="endereco">
+            <h2>Clínica Veterinária PetCare</h2>
+            <p>Cuidando com amor e dedicação do seu melhor amigo</p>
+            <address>
+              Av. das Palmeiras, 123 - Centro, Guarujá - SP <br />
+              (13) 3333-2222 | (13) 98888-7777 <br />
+              <a href="mailto:contato@petcare.com.br">contato@petcare.com.br</a>
+            </address>
+            <div aria-label="Mapa de localização da clínica">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d116687.12568390236!2d-46.31092115871082!3d-23.943720077246503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce00420b733eab%3A0xf42377f671ac1314!2zR3VhcnVqw6EsIFNQ!5e0!3m2!1spt-BR!2sbr!4v1756682149786!5m2!1spt-BR!2sbr"
+                width="350"
+                style="border: 0"
+                allowfullscreen
+                loading="lazy"
+                title="Mapa mostrando a localização da Clínica Veterinária PetCare em Guarujá - SP"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </section>
+        </section>
+
+        
+        <footer class="footer">
+          <p>
+            &copy; 2025 Clínica Veterinária PetCare - Todos os direitos
+            reservados
+          </p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
